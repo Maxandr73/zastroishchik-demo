@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>КОНТУР - жилые дома от застройщика</title>
+  <meta name="description" content="Демонстрационный мини-сайт застройщика: проекты, открытая стройка, планировки и запись на просмотр.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600&family=Wix+Madefor+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="demo-bar">
+    Демонстрационный сайт для проекта Kwork № 3278381 · Название, проекты и контакты вымышлены
+  </div>
+
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="КОНТУР - на главную">
+        <span class="logo__mark"></span>КОНТУР
+      </a>
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#projects">Проекты</a>
+        <a href="#build">Ход стройки</a>
+        <a href="#layouts">Планировки</a>
+        <a href="#about">О компании</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="header__right">
+        <a class="header__phone" href="tel:+74951203840">+7 (495) 120-38-40</a>
+        <a class="btn btn--small" href="#visit">Записаться на просмотр</a>
+        <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="hero__kicker">Жилые кварталы в Москве и Подмосковье</p>
+          <h1>Дома, в которых срок сдачи - это дата, а не обещание</h1>
+          <p class="hero__lead">Проектируем и строим жилые кварталы с фиксированной ценой в договоре, эскроу-счетами и открытым доступом к ходу стройки.</p>
+          <div class="hero__actions">
+            <a class="btn" href="#visit">Записаться на просмотр</a>
+            <a class="btn btn--ghost" href="#projects">Смотреть проекты</a>
+          </div>
+          <dl class="hero__facts">
+            <div><dt>214-ФЗ</dt><dd>деньги на эскроу до сдачи дома</dd></div>
+            <div><dt>0 ₽</dt><dd>доплат за перенос сроков по вине застройщика</dd></div>
+            <div><dt>Каждую неделю</dt><dd>фотоотчёт со строительной площадки</dd></div>
+          </dl>
+        </div>
+        <div class="hero__media">
+          <img src="assets/img/hero-fasad.jpg" alt="Современный жилой комплекс с волнообразным белым фасадом">
+          <div class="hero__caption">
+            <span>ЖК «Тихий берег»</span>
+            <span>2 очередь · сдача IV кв. 2027</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section__head">
+          <h2>Текущие проекты</h2>
+          <p>Три квартала на разных стадиях готовности. Цены фиксируются в договоре долевого участия на момент подписания.</p>
+        </div>
+        <div class="projects">
+          <article class="project-card">
+            <div class="project-card__img">
+              <img src="assets/img/proekt-1.jpg" alt="Фасад жилого дома с деревянными и белыми панелями">
+              <span class="project-card__badge">Продажи открыты</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__top">
+                <h3>ЖК «Тихий берег»</h3>
+                <span class="project-card__price">от 8,4 млн ₽</span>
+              </div>
+              <p class="project-card__loc">Москва, ул. Речная · 12 мин до м. Водный стадион</p>
+              <ul class="project-card__meta">
+                <li>Сдача: IV кв. 2027</li>
+                <li>Квартиры: 38–96 м²</li>
+                <li>Класс: комфорт+</li>
+              </ul>
+              <a class="link-more" href="#visit" data-project="ЖК «Тихий берег»">Записаться на просмотр</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__img">
+              <img src="assets/img/proekt-2.jpg" alt="Вечерний фасад таунхаусов квартала Северный сад">
+              <span class="project-card__badge">Строится · 6 этажей из 9</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__top">
+                <h3>Квартал «Северный сад»</h3>
+                <span class="project-card__price">от 6,9 млн ₽</span>
+              </div>
+              <p class="project-card__loc">Подмосковье, г. Химки · 20 мин до МКАД</p>
+              <ul class="project-card__meta">
+                <li>Сдача: II кв. 2027</li>
+                <li>Квартиры: 34–84 м²</li>
+                <li>Класс: комфорт</li>
+              </ul>
+              <a class="link-more" href="#visit" data-project="Квартал «Северный сад»">Записаться на просмотр</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-card__img">
+              <img src="assets/img/proekt-3.jpg" alt="Современная архитектура жилого комплекса Горизонт">
+              <span class="project-card__badge">Старт продаж</span>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__top">
+                <h3>ЖК «Горизонт»</h3>
+                <span class="project-card__price">от 11,2 млн ₽</span>
+              </div>
+              <p class="project-card__loc">Москва, Хорошёвское шоссе · 7 мин до м. Беговая</p>
+              <ul class="project-card__meta">
+                <li>Сдача: I кв. 2028</li>
+                <li>Квартиры: 42–118 м²</li>
+                <li>Класс: бизнес</li>
+              </ul>
+              <a class="link-more" href="#visit" data-project="ЖК «Горизонт»">Записаться на просмотр</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="build">
+      <div class="container build__grid">
+        <div class="build__media">
+          <img src="assets/img/stroyka.jpg" alt="Рабочие на строительной площадке вяжут арматуру">
+          <div class="build__tag">Фото с площадки · обновлено 2 дня назад</div>
+        </div>
+        <div class="build__content">
+          <h2>Стройка без сюрпризов - видно каждый этап</h2>
+          <p class="build__lead">Мы не просим верить рендерам на слово. Ход работ открыт покупателям и банкам до момента сдачи дома.</p>
+          <ol class="build__steps">
+            <li>
+              <span class="build__num">01</span>
+              <div><strong>Деньги на эскроу-счёте</strong><p>Банк переводит оплату застройщику только после ввода дома в эксплуатацию.</p></div>
+            </li>
+            <li>
+              <span class="build__num">02</span>
+              <div><strong>Фиксированный график</strong><p>Дата сдачи прописана в ДДУ. При срыве сроков по нашей вине платим неустойку без суда.</p></div>
+            </li>
+            <li>
+              <span class="build__num">03</span>
+              <div><strong>Отчёт каждую пятницу</strong><p>Фотографии плиты, кладки и фасада в личном чате проекта - без визита на площадку.</p></div>
+            </li>
+            <li>
+              <span class="build__num">04</span>
+              <div><strong>Приёмка с инженером</strong><p>Перед подписанием акта проверяем стяжку, окна и сети вместе с вами.</p></div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="layouts">
+      <div class="container">
+        <div class="section__head">
+          <h2>Планировки и условия покупки</h2>
+          <p>Светлые квартиры с высотой потолков 2,85 м и тихими спальнями во внутреннем контуре квартала.</p>
+        </div>
+        <div class="layouts__grid">
+          <div class="layouts__list">
+            <div class="layout-row">
+              <div><strong>1-комнатные</strong><span>от 34,2 м² · 5 планировок</span></div>
+              <div class="layout-row__right"><span>от 6,9 млн ₽</span><a href="#visit">Узнать о свободных</a></div>
+            </div>
+            <div class="layout-row">
+              <div><strong>2-комнатные</strong><span>от 52,8 м² · 8 планировок</span></div>
+              <div class="layout-row__right"><span>от 9,6 млн ₽</span><a href="#visit">Узнать о свободных</a></div>
+            </div>
+            <div class="layout-row">
+              <div><strong>3-комнатные</strong><span>от 74,1 м² · 6 планировок</span></div>
+              <div class="layout-row__right"><span>от 13,4 млн ₽</span><a href="#visit">Узнать о свободных</a></div>
+            </div>
+            <div class="buy-terms">
+              <div><strong>Ипотека от 5,7%</strong><p>Семейная и IT-ипотека. Одобрение в 6 банках-партнёрах за 1 день.</p></div>
+              <div><strong>Рассрочка 0%</strong><p>Первый взнос 20%, остаток равными платежами до сдачи дома.</p></div>
+              <div><strong>Trade-in</strong><p>Зачёт старой квартиры по оценке банка - бронируем новую на 30 дней.</p></div>
+            </div>
+          </div>
+          <div class="layouts__media">
+            <img src="assets/img/interior.jpg" alt="Светлая гостиная с деревянной стеной и панорамным окном">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--muted" id="about">
+      <div class="container about__grid">
+        <div>
+          <h2>Застройщик «КОНТУР»</h2>
+          <p class="about__text">Девелоперская команда, которая специализируется на камерных жилых кварталах до 12 этажей. Проектируем сами, строим собственными бригадами и не перепродаём проекты на стадии котлована.</p>
+          <div class="about__stats">
+            <div><span>9</span><p>жилых кварталов построено и сдано</p></div>
+            <div><span>2 400+</span><p>семей живут в наших домах</p></div>
+            <div><span>12 лет</span><p>опыта команды в жилом строительстве</p></div>
+          </div>
+        </div>
+        <div class="about__media">
+          <img src="assets/img/chertezhi.jpg" alt="Архитектор за работой над чертежом фасада">
+        </div>
+      </div>
+    </section>
+
+    <section class="section visit" id="visit">
+      <div class="container visit__grid">
+        <div>
+          <h2>Записаться на просмотр</h2>
+          <p>Оставьте номер - менеджер уточнит удобное время, покажет планировки в офисе продаж или пришлёт подборку свободных квартир в мессенджер.</p>
+        </div>
+        <form class="visit__form" id="visitForm">
+          <label for="projectSelect">Какой проект интересует</label>
+          <select id="projectSelect" name="project">
+            <option>Просто посмотреть все варианты</option>
+            <option>ЖК «Тихий берег»</option>
+            <option>Квартал «Северный сад»</option>
+            <option>ЖК «Горизонт»</option>
+          </select>
+          <label for="phone">Ваш телефон</label>
+          <input id="phone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" required>
+          <button class="btn" type="submit">Отправить заявку</button>
+          <p class="visit__note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных. Звонок или сообщение в WhatsApp - по вашему выбору.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="container footer__grid">
+      <div>
+        <a href="#top" class="logo logo--light"><span class="logo__mark"></span>КОНТУР</a>
+        <p class="footer__copy">© 2026 Застройщик «КОНТУР». Не является публичной офертой. Проектная декларация - в офисе продаж.</p>
+      </div>
+      <div>
+        <strong>Офис продаж</strong>
+        <p>Москва, Хорошёвское шоссе, 12<br>Ежедневно с 10:00 до 20:00</p>
+      </div>
+      <div>
+        <strong>Связаться</strong>
+        <p><a href="tel:+74951203840">+7 (495) 120-38-40</a><br><a href="https://wa.me/79255550138" target="_blank" rel="noopener">Написать в WhatsApp</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
