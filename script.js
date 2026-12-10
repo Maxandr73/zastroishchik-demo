@@ -16,10 +16,9 @@ nav.querySelectorAll('a').forEach((link) => {
   });
 });
 
-document.querySelectorAll('.link-more').forEach((link) => {
+document.querySelectorAll('[data-project]').forEach((link) => {
   link.addEventListener('click', () => {
-    const select = document.getElementById('projectSelect');
-    select.value = link.dataset.project;
+    document.getElementById('projectSelect').value = link.dataset.project;
   });
 });
 
